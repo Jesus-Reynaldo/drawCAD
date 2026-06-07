@@ -19,7 +19,11 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@features/*": ["./features/*"],
+      "@store/*": ["./store/*"],
+      "@infra/*": ["./infrastructure/*"],
+      "@shared/*": ["./shared/*"]
     }
   },
   "include": [
